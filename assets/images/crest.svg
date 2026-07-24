@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff4be"/><stop offset=".55" stop-color="#f2c864"/><stop offset="1" stop-color="#a66b16"/></linearGradient></defs>
+<circle cx="60" cy="60" r="52" fill="#241145" stroke="url(#g)" stroke-width="5"/>
+<path d="M28 77 34 43l18 17 8-28 8 28 18-17 6 34z" fill="url(#g)" stroke="#fff0b3" stroke-width="2"/>
+<circle cx="34" cy="41" r="5" fill="#fff0b3"/><circle cx="60" cy="29" r="5" fill="#fff0b3"/><circle cx="86" cy="41" r="5" fill="#fff0b3"/>
+<text x="60" y="94" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="700" fill="#fff0b3">S</text>
+</svg>
