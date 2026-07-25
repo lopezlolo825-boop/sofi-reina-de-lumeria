@@ -1,7 +1,7 @@
-const CACHE="lumeria-v2.0.0";
+const CACHE="lumeria-v2.1.0-photos";
 const ASSETS=[
   "./","./index.html","./css/app.css","./js/app.js","./js/data.js","./js/state.js",
-  "./js/audio.js","./js/effects.js","./js/ui.js","./js/challenges.js","./js/pwa.js",
+  "./js/audio.js","./js/effects.js","./js/ui.js","./js/challenges.js","./js/pwa.js","./js/photos.js",
   "./manifest.webmanifest","./assets/images/crest.svg","./assets/icons/icon-192.png",
   "./assets/icons/icon-512.png","./assets/icons/apple-touch-icon.png"
 ];
